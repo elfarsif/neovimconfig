@@ -1,4 +1,6 @@
 require("config.lazy")
+-- enable true colors
+vim.opt.termguicolors = true
 -- this enables yanking to clipboard
 vim.opt.clipboard = "unnamedplus"
 -- map kj to escape
